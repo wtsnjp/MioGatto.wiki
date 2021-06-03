@@ -6,6 +6,8 @@ Herein, `<paper id>` denotes the arXiv ID of the paper to annotate.
 2. Access to <http://localhost:4100/> with your browser.
 3. Annotation with the Web interface.
 
+![MioGatto screen shot](./img/page-top.png)
+
 ### Annotation procedure
 
 1. Select a math identifier. The identifiers which have not yet annotated are shown with a gray background.
