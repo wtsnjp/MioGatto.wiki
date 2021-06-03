@@ -1,4 +1,4 @@
-### Getting started
+## Getting started
 
 Herein, `<paper id>` denotes the arXiv ID of the paper to annotate.
 
@@ -8,13 +8,46 @@ Herein, `<paper id>` denotes the arXiv ID of the paper to annotate.
 
 ![MioGatto screen shot](./img/page-top.png)
 
-### Annotation procedure
+The body of the document to annotate is shown in the left side. There are a sidebar at the right side, which provides you features to help you to perform the annotation. The plus sign (`+`) in each section can be clicked and the content will be expanded.
 
-1. Select a math identifier. The identifiers which have not yet annotated are shown with a gray background.
-2. The annotation box will appear on the right side. Choose the most suitable candidate on the list.
-3. Select a span of a source of grounding and click the "Add Source" button (if any)
+## Annotation procedure
 
-### Some notes
+You can annotate two type of information to each math identifier in documents with MioGatto:
+
+* Mathematical concepts: the _meaning_ of an identifier
+* Source of grounding: text spans in documents that are basis of the grounding
+
+### Annotating mathematical concepts
+
+#### 1. Select a math identifier
+
+The identifiers which have not yet annotated are shown with a gray background. Just click arbitrary identifier you want to annotate. The candidate mathematical concepts for the identifier will be shown in the "Concept" section.
+
+![Selecting an identifier](./img/select-mi.gif)
+
+#### 2. Choose the most suitable concept
+
+On the candidate list of mathematical concepts, select one which you think the most suitable for the selected identifier occurrence. Click the corresponding radio button and click the "Confirm" button.
+
+![Selecting a concept](./img/select-concept.gif)
+
+### Annotating sources of grounding
+
+#### 1. Annotate the concept for the occurrence first
+
+Following the above instruction, please annotate the concept for the identifier occurrence first. Sources of grounding corresponding to the selected identifier can be only annotated after annotating a concept.
+
+#### 2. Select a text span and add source of grounding
+
+Make sure the intended identifier occurrence is selected. Select a text span that you think is a source of grounding. When a span is selected, "Add source" button will be shown. Click it to register the selected span as a source of grounding.
+
+![Adding a source](./img/add-sog.gif)
+
+To delete a source, just select the span of source you want to delete and click the "Delete source" button.
+
+![Deleting a source](./img/delete-sog.gif)
+
+## Some notes
 
 * Strongly recommended managing your progress (in the `data/` directory) with VCS such as Git
 * You may feel the dictionary (the mcdict list) is inappropriate, but please choose the best candidate on the list at this point
