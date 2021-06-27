@@ -6,7 +6,7 @@ Herein, `<paper id>` denotes the arXiv ID of the paper to annotate.
 2. Access to <http://localhost:4100/> with your browser.
 3. Annotation with the Web interface.
 
-![MioGatto screen shot](./img/page-top.png)
+![MioGatto screen shot](./img-0.2.0/page-top.png)
 
 The body of the document to annotate is shown in the left side. There are a sidebar at the right side, which provides you features to help you to perform the annotation. The plus sign (`+`) in each section can be clicked and the content will be expanded.
 
@@ -23,13 +23,13 @@ You can annotate two type of information to each math identifier in documents wi
 
 The identifiers which have not yet annotated are shown with a gray background. Just click arbitrary identifier you want to annotate. The candidate mathematical concepts for the identifier will be shown in the "Concept" section.
 
-![Selecting an identifier](./img/select-mi.gif)
+![Selecting an identifier](./img-0.2.0/select-mi.gif)
 
 #### 2. Choose the most suitable concept
 
 On the candidate list of mathematical concepts, select one which you think the most suitable for the selected identifier occurrence. Click the corresponding radio button and click the "Confirm" button.
 
-![Selecting a concept](./img/select-concept.gif)
+![Selecting a concept](./img-0.2.0/select-concept.gif)
 
 ### Annotating sources of grounding
 
@@ -41,11 +41,11 @@ Following the above instruction, please annotate the concept for the identifier 
 
 Make sure the intended identifier occurrence is selected. Select a text span that you think is a source of grounding. When a span is selected, "Add source" button will be shown. Click it to register the selected span as a source of grounding.
 
-![Adding a source](./img/add-sog.gif)
+![Adding a source](./img-0.2.0/add-sog.gif)
 
 To delete a source, just select the span of source you want to delete and click the "Delete source" button.
 
-![Deleting a source](./img/delete-sog.gif)
+![Deleting a source](./img-0.2.0/delete-sog.gif)
 
 ## Some notes
 
