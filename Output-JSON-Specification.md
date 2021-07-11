@@ -39,6 +39,12 @@ In the `concepts` objects, math concepts are stored for each identifier type. Da
 
 # The annotation data (v0.2)
 
+The top-level keys for this are:
+
+- `annotator` (string): The name of the annotator who creates the dictionary.
+- `anno_version` (string): The version of the annotation data specification. Currently `0.2`.
+- `mi_anno` (object): The actual annotation data
+
 Annotation data just stores the ID of the annotated math concept and the IDs of start and end of word `<span>` tags for sources of grounding. Each occurrence is represented in the ID of the `<mi>` tag. The `concept_id` is the position of the concept in the corresponding entry of the dictionary.
 
 ```
