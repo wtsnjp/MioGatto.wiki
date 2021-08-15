@@ -60,5 +60,4 @@ To delete a source, just select the span of source you want to delete and click 
 ## Some notes
 
 * Strongly recommended managing your progress (in the `data/` directory) with VCS such as Git
-* You may feel the dictionary (the mcdict list) is inappropriate, but please choose the best candidate on the list at this point
 * Any suggestion about this annotation tool is welcome
