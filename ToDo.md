@@ -6,7 +6,7 @@
 
 args_type の内容を raw 文字列で表示せずに，いい感じにレンダリングする。（パワポの数式的な感じ）
 
-![image of args_type preview](./img/args_type_preview_image.png)
+![image of args_type preview](./img/args-type-preview.png)
 
 ### why
 
