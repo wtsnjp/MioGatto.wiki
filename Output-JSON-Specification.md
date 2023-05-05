@@ -20,14 +20,14 @@ In the `concepts` objects, math concepts are stored for each identifier type. Da
             "identifiers": {
                 "default": [
                     {
-                        "args_type": [],
+                        "affixes": [],
                         "arity": 0,
                         "description": "Sample concept 1"
                     }
                 ],
                 "roman": [
                     {
-                        "args_type": [],
+                        "affixes": [],
                         "arity": 0,
                         "description": "Sample concept 2"
                     }
