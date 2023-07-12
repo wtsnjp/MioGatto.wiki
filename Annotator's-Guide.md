@@ -47,6 +47,8 @@ On the candidate list of math concepts, select one which you think is the most s
 
 You can also select a math concept and assign it by using keyboard shortcuts. Use number keys (1-9) to select the corresponding math concept in the box, and press the Enter key to assign the selected concept.
 
+After v1.1.0, `j` to "jump to next (unannotated) mi" and `k` to "jump to previous (unannotated) mi" are also supported.
+
 ### Annotating sources of grounding
 
 #### 1. Annotate the concept for the occurrence first
