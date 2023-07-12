@@ -8,28 +8,28 @@ Herein, `<paper id>` denotes the arXiv ID of the paper to annotate.
 
 ![MioGatto screen shot](./img/page-top.png)
 
-The body of the document to annotate is shown in the left side. There are a sidebar at the right side, which provides you features to help you to perform the annotation. The plus sign (`+`) in each section can be clicked and the content will be expanded.
+The body of the document to annotate is shown on the left side. There is a sidebar on the right side, which provides you with features to help you to perform the annotation. The plus sign (`+`) in each section can be clicked, and the content will be expanded.
 
 ## Annotation procedure
 
-You can annotate two type of information to each math identifier in documents with MioGatto:
+You can annotate two types of information to each math identifier in documents with MioGatto:
 
 * Math concepts: the _meaning_ of an identifier
-* Source of grounding: text spans in documents that are basis of the grounding
+* Source of grounding: text spans in documents that are the basis of the grounding
 
 ### Annotating math concepts
 
 #### 1. Select a math identifier occurrence
 
-The identifier occurrences which have not yet annotated are shown with a gray background. Just click arbitrary identifier occurrence you want to annotate. The information about the selected identifier and the candidate math concepts (if any) will be shown in the "Concept" box.
+The identifier occurrences which have not yet been annotated are shown with a gray background. Just click the arbitrary identifier occurrence you want to annotate. The information about the selected identifier and the candidate math concepts (if any) will be shown in the "Concept" box.
 
 ![Selecting an identifier](./img/select-mi.gif)
 
-#### 2. Add new concept to dictionary (if necessary)
+#### 2. Add new concepts to the dictionary (if necessary)
 
-If no math concept is available, or there is no suitable concept for the occurrence, click the "New" button to add an entry to the dictionary. Fill the following information to the dialog that pop-ups:
+If no math concept is available, or there is no suitable concept for the occurrence, click the "New" button to add an entry to the dictionary. Fill in the following information in the dialog that pop-ups:
 
-* Description for the concept.
+* Description of the concept.
 * Arity is the number of arguments for functions. If the concept is not a function, that concept is arity 0.
 * Arguments type is the pattern of usage.
 
@@ -39,7 +39,7 @@ You can edit the above information afterward by clicking the "edit" link at the 
 
 #### 3. Assign a suitable math concept for an occurrence
 
-On the candidate list of math concepts, select one which you think the most suitable for the selected identifier occurrence. Click the corresponding radio button and click the "Assign" button.
+On the candidate list of math concepts, select one which you think is the most suitable for the selected identifier occurrence. Click the corresponding radio button and click the "Assign" button.
 
 ![Selecting a concept](./img/assign-concept.gif)
 
@@ -51,15 +51,15 @@ You can also select a math concept and assign it by using keyboard shortcuts. Us
 
 #### 1. Annotate the concept for the occurrence first
 
-Following the above instruction, please annotate the concept for the identifier occurrence first. Sources of grounding corresponding to the selected identifier can be only annotated after annotating a concept.
+Following the above instruction, please annotate the concept for the identifier occurrence first. Sources of grounding corresponding to the selected identifier can only be annotated after annotating a concept.
 
-#### 2. Select a text span and add source of grounding
+#### 2. Select a text span and add a source of grounding
 
-Make sure the intended identifier occurrence is selected. Select a text span that you think is a source of grounding. When a span is selected, "Add source" button will be shown. Click it to register the selected span as a source of grounding.
+Make sure the intended identifier occurrence is selected. Select a text span that you think is a source of grounding. When a span is selected, the "Add source" button will be shown. Click it to register the selected span as a source of grounding.
 
 ![Adding a source](./img/add-sog.gif)
 
-To delete a source, just select the span of source you want to delete and click the "Delete source" button.
+To delete a source, select the span of the source you want to delete and click the "Delete source" button.
 
 ![Deleting a source](./img/delete-sog.gif)
 
